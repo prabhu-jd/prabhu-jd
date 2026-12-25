@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-labelledby="t">
+<title id="t">AI-powered Jira story automation workflow: Business Requirements → Claude → Story Generation → Human Review → Jira MCP → Stories &amp; Tasks</title>
+<style>
+  .sans { font-family: Poppins, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
+  .serif { font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; font-style: italic; }
+  .flow { stroke-dasharray: 6 8; animation: flow 1.6s linear infinite; }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes flow { to { stroke-dashoffset: -28; } }
+  @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    .flow, .pulse { animation: none; }
+  }
+</style>
+<rect x="0.5" y="0.5" width="799" height="279" rx="18" fill="#0d1117" stroke="#30363d"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f0566a"/></marker></defs><path d="M252 68 L282 68" stroke="#f0566a" stroke-width="1.8" fill="none" class="flow" marker-end="url(#ah)"/><path d="M516 68 L546 68" stroke="#f0566a" stroke-width="1.8" fill="none" class="flow" marker-end="url(#ah)"/><path d="M664 116 L664 162" stroke="#f0566a" stroke-width="1.8" fill="none" class="flow" marker-end="url(#ah)"/><path d="M548 212 L518 212" stroke="#f0566a" stroke-width="1.8" fill="none" class="flow" marker-end="url(#ah)"/><path d="M284 212 L254 212" stroke="#f0566a" stroke-width="1.8" fill="none" class="flow" marker-end="url(#ah)"/>
+  <g>
+    <rect x="24" y="24" width="224" height="88" rx="12" fill="#161b22" stroke="#30363d"/>
+    <text x="42" y="52" class="mono" font-size="12" fill="#f0566a">01</text>
+    <text x="42" y="76" class="sans" font-size="18" font-weight="600" fill="#e6edf3">Business Requirements</text>
+    <text x="42" y="97" class="sans" font-size="13.5" fill="#9ba7b4">Requirement analysis</text>
+  </g>
+  <g>
+    <rect x="288" y="24" width="224" height="88" rx="12" fill="#161b22" stroke="#30363d"/>
+    <text x="306" y="52" class="mono" font-size="12" fill="#f0566a">02</text>
+    <text x="306" y="76" class="sans" font-size="18" font-weight="600" fill="#e6edf3">Claude</text>
+    <text x="306" y="97" class="sans" font-size="13.5" fill="#9ba7b4">Claude API</text>
+  </g>
+  <g>
+    <rect x="552" y="24" width="224" height="88" rx="12" fill="#161b22" stroke="#30363d"/>
+    <text x="570" y="52" class="mono" font-size="12" fill="#f0566a">03</text>
+    <text x="570" y="76" class="sans" font-size="18" font-weight="600" fill="#e6edf3">Story Generation</text>
+    <text x="570" y="97" class="sans" font-size="13.5" fill="#9ba7b4">Stories + acceptance criteria</text>
+  </g>
+  <g>
+    <rect x="552" y="168" width="224" height="88" rx="12" fill="rgba(240,86,106,0.12)" stroke="#f0566a"/>
+    <text x="570" y="196" class="mono" font-size="12" fill="#f0566a">04</text>
+    <text x="570" y="220" class="sans" font-size="18" font-weight="600" fill="#e6edf3">Human Review</text>
+    <text x="570" y="241" class="sans" font-size="13.5" fill="#9ba7b4">Approve or refine</text>
+  </g>
+  <g>
+    <rect x="288" y="168" width="224" height="88" rx="12" fill="#161b22" stroke="#30363d"/>
+    <text x="306" y="196" class="mono" font-size="12" fill="#f0566a">05</text>
+    <text x="306" y="220" class="sans" font-size="18" font-weight="600" fill="#e6edf3">Jira MCP</text>
+    <text x="306" y="241" class="sans" font-size="13.5" fill="#9ba7b4">MCP-based Jira integration</text>
+  </g>
+  <g>
+    <rect x="24" y="168" width="224" height="88" rx="12" fill="#161b22" stroke="#30363d"/>
+    <text x="42" y="196" class="mono" font-size="12" fill="#f0566a">06</text>
+    <text x="42" y="220" class="sans" font-size="18" font-weight="600" fill="#e6edf3">Stories &amp; Tasks</text>
+    <text x="42" y="241" class="sans" font-size="13.5" fill="#9ba7b4">User stories + developer tasks</text>
+  </g>
+</svg>
